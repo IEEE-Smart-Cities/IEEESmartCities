@@ -473,7 +473,7 @@ h3 { font-size: 1.2rem; margin: 0 0 .4rem; }
 }
 .track-item .topics strong { color: var(--text); }
 
-/* Program committee */
+/* Committee lists */
 .committee-list {
   max-width: 780px;
   margin: 8px 0 0;

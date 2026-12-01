@@ -13,7 +13,7 @@ The site files live in the project root; the `site/` folder is not used.
 
 ## Structure
 
-- `index.html`, `about.html`, `program-committee.html`, `tracks.html`,
+- `index.html`, `about.html`, `tracks.html`,
    `call-for-speakers.html`, `contact.html` — main conference pages.
 - `agenda.html`, `speakers.html`, `registration.html` — Phase 2/3 pages,
   currently "coming soon" / high-level placeholders.
